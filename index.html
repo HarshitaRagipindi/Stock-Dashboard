@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Market Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <h1>📈 Stock Market Dashboard</h1>
+            <div class="header-actions">
+                <button class="btn-watchlist" id="watchlistBtn">⭐ Watchlist</button>
+                <button class="theme-toggle" id="themeToggle">🌙</button>
+            </div>
+        </header>
+
+        <!-- Search Section -->
+        <div class="search-section">
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search stocks (e.g., AAPL, MSFT, GOOGL)..." autocomplete="off">
+                <button id="searchBtn">Search</button>
+            </div>
+            <div class="search-suggestions" id="suggestions"></div>
+        </div>
+
+        <!-- Market Status -->
+        <div class="market-status" id="marketStatus">
+            <span class="status-indicator"></span>
+            <span class="status-text">Market Status: Loading...</span>
+        </div>
+
+        <!-- Recently Viewed -->
+        <div class="recent-stocks" id="recentStocks"></div>
+
+        <!-- Loading -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Loading stock data...</p>
+        </div>
+
+        <!-- Error -->
+        <div class="error" id="error"></div>
+
+        <!-- Stock Cards Grid -->
+        <div class="stocks-grid" id="stocksGrid"></div>
+
+        <!-- Watchlist Section -->
+        <div class="watchlist-section" id="watchlistSection">
+            <h2>📊 My Watchlist</h2>
+            <div class="watchlist-grid" id="watchlistGrid"></div>
+            <div class="empty-watchlist" id="emptyWatchlist">
+                <p>Your watchlist is empty</p>
+                <p>Search and add stocks to track them</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
